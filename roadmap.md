@@ -1,4 +1,4 @@
 # Roadmap
 
-- [x] Add Google AdSense tag (ca-pub-1241767061749783) to the site head + ads.txt
+- [x] Disable AdSense delivery until the site has substantial public publisher content
 - [ ] First ad campaign: agree goal and audience, research offer, campaign type, creative, tracking, creation
